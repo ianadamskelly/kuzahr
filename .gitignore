@@ -1,0 +1,19 @@
+# OrangeHRM Git Ignore
+/src/vendor/
+/src/client/node_modules/
+/src/cache/*
+/src/log/*
+/web/dist/
+.env
+*.log
+/installer/log/
+/installer/temp/
+/src/config/conf.php
+/src/client/dist/
+/.agents/
+/biotime_employee.json
+/out.txt
+/build_log.txt
+/fix_attendance.php
+/restore_admin.php
+/tmp_check.php
