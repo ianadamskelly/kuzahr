@@ -1,0 +1,83 @@
+apiv2_training_courses_get:
+  path: /api/v2/training/courses
+  controller: OrangeHRM\Training\Api\CourseAPI::getCourses
+  methods: [ GET ]
+
+apiv2_training_courses_post:
+  path: /api/v2/training/courses
+  controller: OrangeHRM\Training\Api\CourseAPI::postCourse
+  methods: [ POST ]
+
+apiv2_training_course:
+  path: /api/v2/training/courses/{id}
+  controller: OrangeHRM\Training\Api\CourseAPI::putCourse
+  methods: [ PUT ]
+  requirements:
+    id: '\d+'
+
+apiv2_training_course_materials:
+  path: /api/v2/training/courses/{courseId}/materials
+  controller: OrangeHRM\Training\Api\CourseAPI::getCourseMaterials
+  methods: [ GET ]
+  requirements:
+    courseId: '\d+'
+
+apiv2_training_get_certificate_template:
+  path: /api/v2/training/courses/{courseId}/certificate-template
+  controller: OrangeHRM\Training\Controller\TrainingRestController::handle
+  methods: [ GET ]
+  defaults:
+    _api: OrangeHRM\Training\Api\CertificateTemplateAPI
+  requirements:
+    courseId: '\d+'
+
+apiv2_training_save_certificate_template:
+  path: /api/v2/training/courses/{courseId}/certificate-template
+  controller: OrangeHRM\Training\Controller\TrainingRestController::handle
+  methods: [ POST, PUT ]
+  defaults:
+    _api: OrangeHRM\Training\Api\CertificateTemplateAPI
+  requirements:
+    courseId: '\d+'
+
+apiv2_training_record_attachments:
+  path: /api/v2/training/records/{recordId}/attachments
+  controller: OrangeHRM\Training\Controller\TrainingRestController::handle
+  methods: [ GET ]
+  defaults:
+    _api: OrangeHRM\Training\Api\TrainingAttachmentAPI
+  requirements:
+    recordId: '\d+'
+
+##########################
+#        Screens
+##########################
+
+training_courses:
+  path: /training/viewCourses
+  controller: OrangeHRM\Training\Controller\CourseController::handle
+  methods: [ GET ]
+
+training_save_course:
+  path: /training/saveCourse
+  controller: OrangeHRM\Training\Controller\SaveCourseController::handle
+  methods: [ GET ]
+
+training_edit_course:
+  path: /training/editCourse/{id}
+  controller: OrangeHRM\Training\Controller\SaveCourseController::handle
+  methods: [ GET ]
+  requirements:
+    id: '\d+'
+
+training_my_courses:
+  path: /training/myCourses
+  controller: OrangeHRM\Training\Controller\MyAssignedCoursesController::handle
+  methods: [ GET ]
+
+training_design_certificate:
+  path: /training/courses/{courseId}/designCertificate
+  controller: OrangeHRM\Training\Controller\DesignCertificateController::handle
+  methods: [ GET ]
+  requirements:
+    courseId: '\d+'

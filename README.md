@@ -2,7 +2,19 @@
 
 [![Docker Pulls](https://img.shields.io/docker/pulls/orangehrm/orangehrm.svg)](https://hub.docker.com/r/orangehrm/orangehrm) [![SourceForge Downloads](https://img.shields.io/sourceforge/dm/orangehrm.svg)](https://sourceforge.net/projects/orangehrm/) [![SourceForge Downloads](https://img.shields.io/sourceforge/dt/orangehrm.svg)](https://sourceforge.net/projects/orangehrm/)
 
-# OrangeHRM Starter Application
+# OrangeHRM Starter Application (KuzaHR Custom Build)
+
+***
+
+### 🚀 KuzaHR Custom Modules (2026 Update)
+This repository includes specialized modules tailored for KuzaHR management workflows, developed by Ian Adams, Founder of Kuza Kizazi (https://kuzakizazi.com):
+- **Training Module:** Create courses, assign training materials, and design completion certificates.
+- **Surveys Module:** Build custom school QA surveys, manage responses, and view analytic survey results.
+- **Career Development:** Interactive employee tracking for career goals, actionable development plans, and skill gap analysis.
+
+*These features introduce standalone `PublicControllerInterface` APIs bypassing traditional internal REST permission blocks, coupled with fully reactive Vue 3 frontend components located in `src/client/src/orangehrm[Module]Plugin`.*
+
+***
 
 OrangeHRM is a comprehensive Human Resource Management (HRM) System that captures all the essential functionalities required for any enterprise. Copyright (C) 2006 OrangeHRM Inc., http://www.orangehrm.com/
 

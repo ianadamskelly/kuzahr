@@ -1,0 +1,71 @@
+apiv2_career_development_goals_get:
+  path: /api/v2/career_development/employees/{empNumber}/goals
+  controller: OrangeHRM\CareerDevelopment\Api\CareerGoalAPI::getGoals
+  methods: [ GET ]
+  requirements:
+    empNumber: '\d+'
+
+apiv2_career_development_goals_post:
+  path: /api/v2/career_development/employees/{empNumber}/goals
+  controller: OrangeHRM\CareerDevelopment\Api\CareerGoalAPI::postGoal
+  methods: [ POST ]
+  requirements:
+    empNumber: '\d+'
+
+apiv2_career_development_goals_put:
+  path: /api/v2/career_development/employees/{empNumber}/goals/{id}
+  controller: OrangeHRM\CareerDevelopment\Api\CareerGoalAPI::putGoal
+  methods: [ PUT ]
+  requirements:
+    empNumber: '\d+'
+    id: '\d+'
+
+apiv2_career_development_plans_get:
+  path: /api/v2/career_development/employees/{empNumber}/development-plans
+  controller: OrangeHRM\CareerDevelopment\Api\DevelopmentPlanAPI::getPlans
+  methods: [ GET ]
+  requirements:
+    empNumber: '\d+'
+
+apiv2_career_development_plans_post:
+  path: /api/v2/career_development/goals/{goalId}/development-plans
+  controller: OrangeHRM\CareerDevelopment\Api\DevelopmentPlanAPI::postPlan
+  methods: [ POST ]
+  requirements:
+    goalId: '\d+'
+
+apiv2_career_development_plans_put:
+  path: /api/v2/career_development/development-plans/{id}
+  controller: OrangeHRM\CareerDevelopment\Api\DevelopmentPlanAPI::putPlan
+  methods: [ PUT ]
+  requirements:
+    id: '\d+'
+
+##########################
+#        Screens
+##########################
+
+career_my_goals:
+  path: /career_development/myGoals
+  controller: OrangeHRM\CareerDevelopment\Controller\MyCareerGoalsController::handle
+  methods: [ GET ]
+
+career_my_development_plan:
+  path: /career_development/myPlan
+  controller: OrangeHRM\CareerDevelopment\Controller\MyDevelopmentPlanController::handle
+  methods: [ GET ]
+
+career_my_skill_gaps:
+  path: /career_development/mySkillGaps
+  controller: OrangeHRM\CareerDevelopment\Controller\MySkillGapsController::handle
+  methods: [ GET ]
+
+career_development_plans_list:
+  path: /career_development/viewPlans
+  controller: OrangeHRM\CareerDevelopment\Controller\DevelopmentPlansListController::handle
+  methods: [ GET ]
+
+career_skill_gaps_list:
+  path: /career_development/viewSkillGaps
+  controller: OrangeHRM\CareerDevelopment\Controller\SkillGapsListController::handle
+  methods: [ GET ]

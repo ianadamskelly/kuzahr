@@ -1,0 +1,56 @@
+apiv2_surveys_list_get:
+  path: /api/v2/surveys
+  controller: OrangeHRM\Surveys\Api\SurveyAPI::getSurveys
+  methods: [ GET ]
+
+apiv2_surveys_list_post:
+  path: /api/v2/surveys
+  controller: OrangeHRM\Surveys\Api\SurveyAPI::postSurvey
+  methods: [ POST ]
+
+apiv2_survey:
+  path: /api/v2/surveys/{id}
+  controller: OrangeHRM\Surveys\Api\SurveyAPI::putSurvey
+  methods: [ PUT ]
+  requirements:
+    id: '\d+'
+
+##########################
+#        Screens
+##########################
+
+surveys_list:
+  path: /surveys/viewSurveys
+  controller: OrangeHRM\Surveys\Controller\SurveyListController::handle
+  methods: [ GET ]
+
+surveys_save:
+  path: /surveys/saveSurvey
+  controller: OrangeHRM\Surveys\Controller\SaveSurveyController::handle
+  methods: [ GET ]
+
+surveys_edit:
+  path: /surveys/editSurvey/{id}
+  controller: OrangeHRM\Surveys\Controller\SaveSurveyController::handle
+  methods: [ GET ]
+  requirements:
+    id: '\d+'
+
+surveys_results:
+  path: /surveys/results/{id}
+  controller: OrangeHRM\Surveys\Controller\SurveyResultsController::handle
+  methods: [ GET ]
+  requirements:
+    id: '\d+'
+
+surveys_my_surveys:
+  path: /surveys/mySurveys
+  controller: OrangeHRM\Surveys\Controller\MySurveysController::handle
+  methods: [ GET ]
+
+surveys_take:
+  path: /surveys/take/{id}
+  controller: OrangeHRM\Surveys\Controller\TakeSurveyController::handle
+  methods: [ GET ]
+  requirements:
+    id: '\d+'
